@@ -111,16 +111,6 @@ O projeto possui a estrutura planejada para utilização de DataLoaders durante 
 - [Documentação de integração do front-end](DOCUMENTACAO_INTEGRACAO_FRONTEND_GAMEBOX.md)
 - [Estudo sobre DataLoaders](DATALOADERS_ESTUDO.md)
 
-## Equipe
-
-Projeto desenvolvido por:
-
-- Laura
-- Luciano
-- Luiz
-- Michel
-- Rafael
-
 ## Licença
 
 Este projeto foi desenvolvido para fins acadêmicos como parte de um Projeto Integrador. A definição de uma licença pública ainda não foi realizada.
